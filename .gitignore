@@ -1,0 +1,10 @@
+*.xpi
+*.zip
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc
+captures/
+evidence/
+profiles/
